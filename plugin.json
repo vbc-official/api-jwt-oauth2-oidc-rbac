@@ -1,0 +1,17 @@
+{
+  "name": "api-jwt-oauth2-oidc-rbac",
+  "displayName": "Authentication and Authorization with OAuth2, OIDC, JWT, and RBAC (Xác thực và Phân quyền với OAuth2, OIDC, JWT và RBAC)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/api-jwt-oauth2-oidc-rbac",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Authentication and Authorization with OAuth2, OIDC, JWT, and RBAC | Xác thực và Phân quyền với OAuth2, OIDC, JWT và RBAC - Triển khai xác thực bảo mật và phân quyền chi tiết bằng luồng",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply api-jwt-oauth2-oidc-rbac (Xác thực và Phân quyền với OAuth2, OIDC, JWT và RBAC) to my current task",
+    "Validate inputs and checklist for api-jwt-oauth2-oidc-rbac"
+  ]
+}
